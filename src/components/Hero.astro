@@ -1,0 +1,68 @@
+---
+const title = "We Build Digital Experiences";
+const description =
+  "Creative design, modern technology, and innovative ideas to help yourbusiness stand out.";
+---
+
+<section class="hero">
+  <div class="hero-content">
+    <span class="eyebrow">CREATIVE DIGITAL STUDIO</span>
+    <h1>{title}</h1>
+    <p>{description}</p>
+    <a href="/services" class="button">
+      Explore Our Services
+    </a>
+  </div>
+</section>
+
+<style>
+  .hero {
+    min-height: 75vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 60px 8%;
+    background: radial-gradient(circle at 50% 30%, #312e81, #111827 65%);
+  }
+
+  .hero-content {
+    max-width: 750px;
+  }
+
+  .eyebrow {
+    color: #a78bfa;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 3px;
+  }
+
+  h1 {
+    color: white;
+    font-size: clamp(2.5rem, 6vw, 5rem);
+    line-height: 1.1;
+    margin: 24px 0;
+  }
+
+  p {
+    color: #cbd5e1;
+    font-size: 18px;
+    line-height: 1.7;
+    margin-bottom: 32px;
+  }
+
+  .button {
+    display: inline-block;
+    background: #8b5cf6;
+    color: white;
+    padding: 15px 26px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: 600;
+    trasition: background 0.2s ease;
+  }
+
+  .button:hover {
+    background: #7c3aed;
+  }
+</style>

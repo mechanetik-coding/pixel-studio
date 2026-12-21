@@ -1,0 +1,42 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import ContactForm from "../components/ContactForm.astro";
+---
+
+<BaseLayout
+  title="Contact | Pixel Studio"
+  description="Get in touch with Pixel Studio to start your next project."
+>
+  <section class="contact-intro">
+    <span class="eyebrow">GET IN TOUCH</span>
+    <h1>Let's Build Something Together</h1>
+    <p>Tell us a little about your project and we'll get back to you soon.</p>
+  </section>
+
+  <ContactForm />
+</BaseLayout>
+
+<style>
+  .contact-intro {
+    text-align: center;
+    padding: 80px 8% 0;
+  }
+
+  .eyebrow {
+    color: #a78bfa;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 3px;
+  }
+
+  h1 {
+    color: white;
+    font-size: clamp(2.5rem, 6vw, 4rem);
+    margin: 24px 0;
+  }
+
+  p {
+    color: #cbd5e1;
+    font-size: 18px;
+  }
+</style>

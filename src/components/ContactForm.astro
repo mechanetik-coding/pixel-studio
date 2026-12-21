@@ -1,0 +1,128 @@
+---
+---
+
+<form id="contact-form" class="contact-form">
+  <div class="field">
+    <label for="name">Name</label>
+    <input id="name" name="name" type="text" placeholder="Your name" required />
+  </div>
+
+  <div class="field">
+    <label for="email">Email</label>
+    <input
+      id="email"
+      name="email"
+      type="email"
+      placeholder="you@example.com"
+      required
+    />
+  </div>
+
+  <div class="field">
+    <label for="service">What do you need?</label>
+    <select id="service" name="service">
+      <option>Custom Website</option>
+      <option>E-commerce Store</option>
+      <option>Logo & Brand Identity</option>
+      <option>SEO</option>
+      <option>Something Else</option>
+    </select>
+  </div>
+
+  <div class="field">
+    <label for="message">Message</label>
+    <textarea
+      id="message"
+      name="message"
+      rows="5"
+      placeholder="Tell us about your project..."
+      required
+    ></textarea>
+  </div>
+
+  <button type="submit" class="button">
+    Send Message
+  </button>
+</form>
+
+<style>
+  .contact-form {
+    max-width: 600px;
+    margin: 0 auto;
+    padding: 40px 8% 80px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .field {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  label {
+    color: white;
+    font-size: 14px;
+    font-weight: 600;
+  }
+
+  input,
+  select,
+  textarea {
+    padding: 14px 16px;
+    border-radius: 8px;
+    border: 1px solid #334155;
+    background: #1e293b;
+    color: white;
+    font-family: inherit;
+    font-size: 16px;
+  }
+
+  input:focus,
+  select:focus,
+  textarea:focus {
+    outline: 2px solid #8b5cf6;
+    border-color: transparent;
+  }
+
+  .button {
+    background: #8b5cf6;
+    color: white;
+    padding: 15px 26px;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s ease;
+  }
+
+  .button:hover {
+    background: #7c3aed;
+  }
+</style>
+
+<script>
+  const form = document.getElementById("contact-form");
+
+  form?.addEventListener("submit", (event) => {
+    event.preventDefault();
+
+    const data = new FormData(form as HTMLFormElement);
+    const name = data.get("name");
+    const email = data.get("email");
+    const service = data.get("service");
+    const message = data.get("message");
+
+    const subject = encodeURIComponent(`Pixel Studio inquiry: ${service}`);
+    const body = encodeURIComponent(
+      `Name: ${name}\nEmail: ${email}\nService: ${service}\n\n${message}`,
+    );
+
+    const user = "nataliebeggin";
+    const domain = "yahoo.com";
+
+    window.location.href = `mailto:${user}@${domain}?subject=${subject}&body=${body}`;
+  });
+</script>

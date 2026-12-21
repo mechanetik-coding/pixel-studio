@@ -1,0 +1,17 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import Hero from "../components/Hero.astro";
+const base = import.meta.env.BASE_URL + "/";
+---
+
+<BaseLayout
+  title="About | Pixel Studio"
+  description="Learn more about Pixel Studio, a creative digital agency."
+>
+  <Hero
+    title="A Small Studio With Big Ideas"
+    description="We are designers and developers who believe great websites should be beautiful, fast, and easy to use."
+    buttonText="Get In Touch"
+    buttonLink={`${base}contact`}
+  />
+</BaseLayout>
